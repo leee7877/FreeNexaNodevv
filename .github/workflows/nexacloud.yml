@@ -1,4 +1,4 @@
-name: Deploy NexaCloud
+name: Deeploy NexaCloud
 on:
   push:
     branches: [main]
